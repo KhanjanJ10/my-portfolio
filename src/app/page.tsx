@@ -416,7 +416,7 @@ export default function App() {
       <nav className="fixed top-0 w-full z-50 p-6 flex justify-between items-center bg-black/30 backdrop-blur-sm border-b border-white/10 transition-all shadow-sm">
         <div className="font-bold text-white tracking-tighter text-xl flex items-center gap-2">
           <div className="w-2 h-2 rounded-full bg-red-600 animate-pulse" />
-          SYNC<span className="text-zinc-500 font-light">.PRO</span>
+          SUBLIME<span className="text-zinc-500 font-light">.PRO</span>
         </div>
         <div className="hidden md:flex gap-8 text-sm font-medium text-zinc-400">
           <a href="#experience" className="hover:text-white transition-colors">Experience</a>
@@ -738,7 +738,7 @@ export default function App() {
           <div>© {new Date().getFullYear()} Professional Subtitling & Design.</div>
           <div className="flex gap-6 mt-4 md:mt-0">
             <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
-            <a href="mailto:yourname@gmail.com" className="hover:text-white transition-colors">Email</a>
+            <a href="mailto:khanjanjoshi91@gmail.com" className="hover:text-white transition-colors">Email</a>
           </div>
         </footer>
 
