@@ -579,7 +579,7 @@ export default function App() {
               ].map((skill, i) => (
                 <GlassCard key={i} delay={i * 50} className="p-6 flex flex-col items-start justify-center gap-4 hover:border-zinc-500/50">
                   <div className="text-red-500/80 group-hover:text-red-400 transition-colors duration-300">
-                    {React.cloneElement(skill.icon as React.ReactElement, { size: 28, strokeWidth: 1.5 })}
+                    {React.cloneElement(skill.icon as any, { size: 28, strokeWidth: 1.5 })}
                   </div>
                   <span className="font-medium text-sm text-zinc-200">{skill.name}</span>
                 </GlassCard>
