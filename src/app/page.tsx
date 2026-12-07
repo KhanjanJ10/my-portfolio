@@ -359,7 +359,7 @@ const TechnicalBackground: React.FC = () => {
            </div>
            <div className="h-6 flex items-end gap-1 opacity-50">
              {[...Array(20)].map((_, i) => (
-               <div key={i} className="flex-1 bg-red-600/40 rounded-t-sm" style={{ height: `${Math.random() * 100}%` }}></div>
+               <div key={i} className="flex-1 bg-red-600/40 rounded-t-sm" style={{ height: `${25 + ((i * 37) % 75)}%` }}></div>
              ))}
            </div>
         </div>
@@ -509,9 +509,10 @@ export default function App() {
             </div>
 
             <div className="grid grid-cols-2 gap-4">
-              <StatCard label="Subtitle Files Processed" value="300" suffix="+" delay={0} />
-              <StatCard label="Titles Worked On" value="50" suffix="+" delay={100} />
-              <StatCard label="Months Production Exp" value="6" suffix="+" delay={200} />
+              <StatCard label="Subtitle Files Processed" value="900" suffix="+" delay={0} />
+              <StatCard label="Titles Worked On" value="75" suffix="+" delay={100} />
+              <StatCard label="Months Production Exp" value="9" suffix="+" delay={200} />
+              <StatCard label="Languages Worked On" value="35" suffix="+" delay={200} />
               <StatCard label="Deadline Success" value="100" suffix="%" delay={300} highlight />
             </div>
           </div>
