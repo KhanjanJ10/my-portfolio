@@ -447,8 +447,8 @@ export default function App() {
               
               <h1 className="text-5xl md:text-7xl lg:text-[5.5rem] font-bold tracking-tighter leading-[1.05] text-white mb-6 text-glow"
                   style={{ transform: `translate(${mousePos.boundedX * -5}px, ${mousePos.boundedY * -5}px)`, transition: 'transform 0.1s ease-out' }}>
-                Subtitle Editor.<br />
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-zinc-400 to-zinc-600">Localization Specialist.</span>
+                <br />
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-zinc-400 to-zinc-600"> Content Localization Specialist.</span>
               </h1>
               
               <p className="text-lg md:text-xl text-zinc-400 max-w-2xl mb-12 font-light leading-relaxed">
